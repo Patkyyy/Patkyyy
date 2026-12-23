@@ -21,7 +21,20 @@ A UTCN project that uses YOLOv8 and TensorRT to detect obstacles in real time on
 
 ## Languages & Tools
 
-Java, Python, C, C++, JavaScript, HTML, CSS, Spring, MySQL, Git, GitHub
+Technologies and concepts I've studied through coursework and projects.
+
+| Area | Technologies and concepts |
+| --- | --- |
+| Programming | C, C++, Java, Python, JavaScript, Assembly, Haskell, Prolog |
+| Web development | HTML, CSS, React, Spring Boot, REST APIs, Hibernate |
+| Databases | SQL, MySQL, PostgreSQL |
+| Software engineering | UML, design patterns, Git, GitHub |
+| Operating systems & networking | Linux, Bash, POSIX, TCP/IP, UDP, Wireshark |
+| Embedded systems & digital design | Microcontrollers, FPGA, VHDL, Vivado |
+| AI & computer vision | Machine learning, neural networks, OpenCV, YOLO, TensorRT |
+| Robotics | ROS 2, NVIDIA Jetson |
+| Computer graphics | OpenGL, GLSL |
+| Numerical computing | MATLAB, NumPy |
 
 ## Connect
 
