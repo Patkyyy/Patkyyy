@@ -16,6 +16,8 @@ How can AI agents work together safely and reliably? This research companion to 
 
 ## Academic Projects
 
+[Browse my academic projects on GitHub](https://github.com/Patkyyy-Academic)
+
 **Hardware-Accelerated Obstacle Avoidance** · `obstacle-avoidance-ssc` · Private  
 A UTCN project that uses YOLOv8 and TensorRT to detect obstacles in real time on a Jetson Orin Nano and shares detections through ROS 2.
 
