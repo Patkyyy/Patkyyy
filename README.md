@@ -1,24 +1,29 @@
-# Patcas Rares 
+# Patcas Rares
 
-`Software Engineering Student · Gym Enthusiast · Rebuilding Myself Day by Day`
+I study Computer Engineering at the Technical University of Cluj-Napoca (UTCN). My projects explore how software coordinates AI agents, monitors energy use, and processes sensor data in real time.
 
----
+## Engineering Projects
 
-## About Me
+- **UKKO Platform** · `ukko-platform` · Private  
+  A platform for coordinating AI agents on complex tasks under explicit limits on permissions, time, and cost.
+- **SolarPulse** · `solarpulse` · Private · In design  
+  A residential solar monitoring project focused on understanding electricity use, battery performance, and potential savings across equipment brands.
 
-I’m a Software Engineering student at UTCN, passionate about building clean, efficient software and constantly improving my skills.  
-I’m disciplined, ambitious, and highly driven — when I commit to something, I follow through until it’s done.  
-I enjoy being part of a team, learning from others, and pushing myself to grow both personally and professionally.  
-My goal is to develop strong technical foundations and become the kind of engineer who delivers real value through well-crafted solutions.
+## Research & Publications
 
-🧰 Languages & Tools
-<p align="left"> <!-- Known --> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" /> <!-- Web basics --> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" /> <!-- Learning / Next --> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" /> <!-- Tools --> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" /> </p>
+**[UKKO Research](https://github.com/Patkyyy/ukko-research)** · Public  
+How can AI agents work together safely and reliably? This research companion to UKKO documents the research question, planned experiments, and progress so far.
 
-## 🔗 Links
+## Academic Projects
 
-### Connect with me
+**Hardware-Accelerated Obstacle Avoidance** · `obstacle-avoidance-ssc` · Private  
+A UTCN project that uses YOLOv8 and TensorRT to detect obstacles in real time on a Jetson Orin Nano and shares detections through ROS 2.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/patcas-rares-73ab05389/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/patcasrares/)
+## Languages & Tools
 
+Java, Python, C, C++, HTML, CSS, Git, GitHub  
+Currently learning JavaScript, Spring, and MySQL.
 
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/patcas-rares-73ab05389/) · [Instagram](https://www.instagram.com/patcasrares/)
