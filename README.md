@@ -21,8 +21,7 @@ A UTCN project that uses YOLOv8 and TensorRT to detect obstacles in real time on
 
 ## Languages & Tools
 
-Java, Python, C, C++, HTML, CSS, Git, GitHub  
-Currently learning JavaScript, Spring, and MySQL.
+Java, Python, C, C++, JavaScript, HTML, CSS, Spring, MySQL, Git, GitHub
 
 ## Connect
 
